@@ -154,7 +154,7 @@ function App() {
               <div className="stat-card stat-note"><Sparkles size={20}/><span>Always learning.<br/>Always building.</span></div>
             </div>
           </div>
-          <div className="education-strip reveal"><div className="edu-icon"><GraduationCap size={22}/></div><div><small>EDUCATION</small><b>B.E. — Computer Science & Engineering</b><span>M.S. Bidve Engineering College, Latur · Present · CGPA 7.6/10</span></div><span className="edu-tag">UNDERGRADUATE</span></div>
+          <div className="education-strip reveal"><div className="edu-icon"><GraduationCap size={22}/></div><div><small>EDUCATION</small><b>B.Tech — Computer Science & Engineering</b><span>M.S. Bidve Engineering College, Latur · Present · CGPA 7.6/10</span></div><span className="edu-tag">UNDERGRADUATE</span></div>
         </section>
 
         <section className="skills section-wrap section-space" id="skills">
